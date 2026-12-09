@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\ajax\\MyProject\\MyProject.csproj": {}
+    "D:\\asp\\MyProject.csproj": {}
   },
   "projects": {
-    "D:\\ajax\\MyProject\\MyProject.csproj": {
+    "D:\\asp\\MyProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ajax\\MyProject\\MyProject.csproj",
+        "projectUniqueName": "D:\\asp\\MyProject.csproj",
         "projectName": "MyProject",
-        "projectPath": "D:\\ajax\\MyProject\\MyProject.csproj",
+        "projectPath": "D:\\asp\\MyProject.csproj",
         "packagesPath": "C:\\Users\\bodro\\.nuget\\packages\\",
-        "outputPath": "D:\\ajax\\MyProject\\obj\\",
+        "outputPath": "D:\\asp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\bodro\\AppData\\Roaming\\NuGet\\NuGet.Config"
